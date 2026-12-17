@@ -1,6 +1,6 @@
 # EITFWH-DCU-GPU
 
-**Language / 语言**: [中文](#中文) | [English](#english)
+[中文](#中文) · [English](#english) | **[引用方式](#引用方式)** · **[Citation](#citation)**
 
 ---
 
@@ -12,11 +12,37 @@
 
 ---
 
+### 引用方式
+
+如果您在研究中使用了 **EITFWH-DCU-GPU** 或其修改版本，敬请在发表相关成果时引用以下论文。
+
+> Wang Q, Shao M, Jiang H. Multi-DCU parallelization of the FW–H solver for aeroacoustic simulations[J]. *Computer Physics Communications*, 2026, **327**: 110284.<br>
+> DOI [10.1016/j.cpc.2026.110284](https://doi.org/10.1016/j.cpc.2026.110284)
+
+<details>
+<summary>展开查看 BibTeX</summary>
+
+```bibtex
+@article{Wang2026EITFWH,
+  author  = {Wang, Qixing and Shao, Mingyu and Jiang, Hanbo},
+  title   = {{Multi-DCU} parallelization of the {FW--H} solver for aeroacoustic simulations},
+  journal = {Computer Physics Communications},
+  volume  = {327},
+  pages   = {110284},
+  year    = {2026},
+  doi     = {10.1016/j.cpc.2026.110284}
+}
+```
+
+</details>
+
+---
+
 ### 最新更新：DCU/GPU 加速
 
 本版本重点更新了 **FW-H 积分阶段的 DCU/GPU 加速能力**。通过将计算密集型的声学积分过程卸载到 DCU/GPU 加速设备上，可有效提升长时间序列、大规模积分面和多观测点条件下的后处理效率。
 
-该更新主要用于解决：
+该更新主要用于解决以下问题。
 
 * FW-H 后处理计算耗时过长
 * 积分面元数量大、时间序列长、观测点多
@@ -29,8 +55,7 @@
 ### 主要特性
 
 * 基于 **FW-H 声学类比** 的非定常声辐射预测
-* 支持典型声源机制：
-
+* 支持以下典型声源机制
   * **单极子（Monopole）**
   * **偶极子（Dipole）**
   * **四极子（Quadrupole）**
@@ -57,17 +82,9 @@
 
 ### 参考资料（文档）
 
-文档仓库：
-
-* https://github.com/EITAeroacoustics/EITFWH-Doc
-
-资料入口：
-
-* **环境搭建 / 开发说明**：
-  https://github.com/EITAeroacoustics/EITFWH-Doc/blob/main/EITFWH_develop_note.pdf
-
-* **用户手册**：
-  https://github.com/EITAeroacoustics/EITFWH-Doc/blob/main/EITFWH_userguide.pdf
+* [文档仓库](https://github.com/EITAeroacoustics/EITFWH-Doc)
+* [环境搭建 / 开发说明（PDF）](https://github.com/EITAeroacoustics/EITFWH-Doc/blob/main/EITFWH_develop_note.pdf)
+* [用户手册（PDF）](https://github.com/EITAeroacoustics/EITFWH-Doc/blob/main/EITFWH_userguide.pdf)
 
 ---
 
@@ -83,17 +100,17 @@
 
 开发者团队欢迎对气动声学、流动噪声、高性能计算以及 GPU/DCU 并行计算感兴趣的研究人员共同参与项目发展与应用推广。
 
-课题组招收：博士生、博士后、访问学者、科研助理及实习生。
+课题组招收博士生、博士后、访问学者、科研助理及实习生。
 
 ---
 
 ### 联系方式
 
-* **维护人员**：王启星
-* **开发人员**：王启星，邵明宇，姜汉博
-* **团队主页**：https://aeroacoustics.cn
-* **电子邮箱**：[hjiang@eitech.edu.cn](mailto:hjiang@eitech.edu.cn)
-* **通讯地址**：浙江省宁波市镇海区庄市街道同心路 568 号
+* **维护人员**　王启星
+* **开发人员**　王启星、邵明宇、姜汉博
+* **团队主页**　<https://aeroacoustics.cn>
+* **电子邮箱**　[hjiang@eitech.edu.cn](mailto:hjiang@eitech.edu.cn)
+* **通讯地址**　浙江省宁波市镇海区庄市街道同心路 568 号
 
 ---
 
@@ -105,11 +122,37 @@ This version extends the original MPI-based multi-node framework by introducing 
 
 ---
 
+### Citation
+
+If you use **EITFWH-DCU-GPU** or a modified version of the code in your research, please cite the following paper in any resulting publications.
+
+> Qixing Wang, Mingyu Shao, and Hanbo Jiang. Multi-DCU parallelization of the FW–H solver for aeroacoustic simulations. *Computer Physics Communications* **327** (2026), 110284.<br>
+> DOI [10.1016/j.cpc.2026.110284](https://doi.org/10.1016/j.cpc.2026.110284)
+
+<details>
+<summary>Show BibTeX</summary>
+
+```bibtex
+@article{Wang2026EITFWH,
+  author  = {Wang, Qixing and Shao, Mingyu and Jiang, Hanbo},
+  title   = {{Multi-DCU} parallelization of the {FW--H} solver for aeroacoustic simulations},
+  journal = {Computer Physics Communications},
+  volume  = {327},
+  pages   = {110284},
+  year    = {2026},
+  doi     = {10.1016/j.cpc.2026.110284}
+}
+```
+
+</details>
+
+---
+
 ### Latest Update: DCU/GPU Acceleration
 
 This release introduces **DCU/GPU acceleration for the FW-H integration stage**. By offloading the computationally intensive acoustic integration process to DCU/GPU devices, the software can efficiently handle long time histories, large integration surfaces, and many observer locations.
 
-This update is designed to address:
+This update addresses the following challenges.
 
 * Excessive runtime in FW-H post-processing
 * Large integration surfaces, long time series, and many observers
@@ -122,8 +165,7 @@ This update is designed to address:
 ### Key Features
 
 * Unsteady acoustic radiation prediction based on the **FW-H acoustic analogy**
-* Supports typical acoustic source mechanisms:
-
+* Support for the following acoustic source mechanisms
   * **Monopole**
   * **Dipole**
   * **Quadrupole**
@@ -150,17 +192,9 @@ This update is designed to address:
 
 ### Documentation
 
-Documentation repository:
-
-* https://github.com/EITAeroacoustics/EITFWH-Doc
-
-Quick links:
-
-* **Environment setup / Developer notes**:
-  https://github.com/EITAeroacoustics/EITFWH-Doc/blob/main/EITFWH_develop_note.pdf
-
-* **User guide**:
-  https://github.com/EITAeroacoustics/EITFWH-Doc/blob/main/EITFWH_userguide.pdf
+* [Documentation repository](https://github.com/EITAeroacoustics/EITFWH-Doc)
+* [Environment setup / Developer notes (PDF)](https://github.com/EITAeroacoustics/EITFWH-Doc/blob/main/EITFWH_develop_note.pdf)
+* [User guide (PDF)](https://github.com/EITAeroacoustics/EITFWH-Doc/blob/main/EITFWH_userguide.pdf)
 
 ---
 
@@ -176,14 +210,14 @@ Quick links:
 
 We welcome researchers and engineers interested in aeroacoustics, flow-induced noise, high-performance computing, and GPU/DCU parallel computing to collaborate and contribute to the project.
 
-Open positions: PhD students, postdocs, visiting scholars, research assistants, and interns.
+Our group welcomes applications from prospective PhD students, postdocs, visiting scholars, research assistants, and interns.
 
 ---
 
 ### Contact
 
-* **Maintainer**: Qixing Wang
-* **Developers**: Qixing Wang, Mingyu Shao, Hanbo Jiang
-* **Team Website**: https://aeroacoustics.cn
-* **Email**: [hjiang@eitech.edu.cn](mailto:hjiang@eitech.edu.cn)
-* **Mailing Address**: No. 568 Tongxin Road, Zhuangshi Street, Zhenhai District, Ningbo, Zhejiang, China
+* **Maintainer** — Qixing Wang
+* **Developers** — Qixing Wang, Mingyu Shao, Hanbo Jiang
+* **Team Website** — <https://aeroacoustics.cn>
+* **Email** — [hjiang@eitech.edu.cn](mailto:hjiang@eitech.edu.cn)
+* **Mailing Address** — No. 568 Tongxin Road, Zhuangshi Street, Zhenhai District, Ningbo, Zhejiang, China
